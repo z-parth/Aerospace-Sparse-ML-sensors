@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: mh70-pressure-reconstruction
+Version: 0.1.0
+Summary: Sparse-sensor pressure reconstruction for the MH70 airfoil
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.1
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: scikit-learn>=1.4
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: joblib>=1.3
+Requires-Dist: torch>=2.2
